@@ -1,0 +1,4 @@
+interface:
+  display_name: "Competitor Analysis"
+  short_description: "Analyze competitors and market position"
+  default_prompt: "Use $competitor-analysis to analyze this competitive landscape and strategic opportunity."
